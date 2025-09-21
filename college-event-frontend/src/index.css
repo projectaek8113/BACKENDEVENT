@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional custom styles */
+body {
+  @apply bg-violet-100; /* 👈 this makes the whole background light violet */
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
